@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#哌醋甲酯" class="toc-anchor"></a> 哌醋甲酯
 
 > 冰的相似物，第一类精神药物，同理<a href="/Drugs/MOP" class="is-internal-link is-valid-page">吗啡</a>——非医用就是毒品\
@@ -60,47 +58,21 @@
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://en.wikipedia.org/wiki/Methylphenidate"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    实际上，尽管应该说咖啡因具有成瘾性，但这种成瘾性仍在可控范围内
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    <a href="https://en.wikipedia.org/wiki/Methylphenidate"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>，跳步
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-4.  <div id="fn4">
-
-    <a href="https://m.psychonautwiki.org/wiki/Methylphenidate"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref4" class="footnote-backref">↩︎</a>
-
-    </div>
-
-5.  <div id="fn5">
-
-    <a href="https://m.psychonautwiki.org/wiki/Methylphenidate"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref5" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://en.wikipedia.org/wiki/Methylphenidate"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2">实际上，尽管应该说咖啡因具有成瘾性，但这种成瘾性仍在可控范围内
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3"><a href="https://en.wikipedia.org/wiki/Methylphenidate"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>，跳步
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+<li id="fn4"><a href="https://m.psychonautwiki.org/wiki/Methylphenidate"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref4" class="footnote-backref">↩︎</a></li>
+<li id="fn5"><a href="https://m.psychonautwiki.org/wiki/Methylphenidate"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref5" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

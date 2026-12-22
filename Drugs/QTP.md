@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#喹硫平" class="toc-anchor"></a> 喹硫平
 
 > **罄竹难书的毒药！**
@@ -101,73 +99,32 @@ class="is-internal-link is-valid-page">美金刚</a>\
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    图源<a href="https://psychonautwiki.org/wiki/File:Quetiapine.svg"
-    class="is-external-link" rel="noreferrer"
-    target="_blank">PsychonautWiki</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    <a href="https://en.wikipedia.org/wiki/Quetiapine"
-    class="is-external-link" rel="noreferrer" target="_blank">Wikipedia</a>
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    《精神药理学（第二版）》 - 江开达
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-4.  <div id="fn4">
-
-    <a href="https://en.wikipedia.org/wiki/Quetiapine"
-    class="is-external-link" rel="noreferrer"
-    target="_blank">https://en.wikipedia.org/wiki/Quetiapine</a>
-    <a href="#fnref4" class="footnote-backref">↩︎</a>
-
-    </div>
-
-5.  <div id="fn5">
-
-    来自<a href="tripsit.me" class="is-asset-link">TripSit’s Factsheets</a>
-    <a href="#fnref5" class="footnote-backref">↩︎</a>
-
-    </div>
-
-6.  <div id="fn6">
-
-    机翻自<a href="https://m.psychonautwiki.org/wiki/Quetiapine"
-    class="is-external-link" rel="noreferrer"
-    target="_blank">PsychonautWiki</a>
-    <a href="#fnref6" class="footnote-backref">↩︎</a>
-
-    </div>
-
-7.  <div id="fn7">
-
-    以上两段皆来自<a href="https://m.psychonautwiki.org/wiki/Quetiapine"
-    class="is-external-link" rel="noreferrer"
-    target="_blank">PsychonautWiki</a>
-    <a href="#fnref7" class="footnote-backref">↩︎</a>
-
-    </div>
-
-8.  <div id="fn8">
-
-    富马酸喹硫平片说明书（启维）
-    <a href="#fnref8" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1">图源<a href="https://psychonautwiki.org/wiki/File:Quetiapine.svg"
+class="is-external-link" rel="noreferrer"
+target="_blank">PsychonautWiki</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2"><a href="https://en.wikipedia.org/wiki/Quetiapine"
+class="is-external-link" rel="noreferrer" target="_blank">Wikipedia</a>
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3">《精神药理学（第二版）》 - 江开达
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+<li id="fn4"><a href="https://en.wikipedia.org/wiki/Quetiapine"
+class="is-external-link" rel="noreferrer"
+target="_blank">https://en.wikipedia.org/wiki/Quetiapine</a>
+<a href="#fnref4" class="footnote-backref">↩︎</a></li>
+<li id="fn5">来自<a href="tripsit.me" class="is-asset-link">TripSit’s Factsheets</a>
+<a href="#fnref5" class="footnote-backref">↩︎</a></li>
+<li id="fn6">机翻自<a href="https://m.psychonautwiki.org/wiki/Quetiapine"
+class="is-external-link" rel="noreferrer"
+target="_blank">PsychonautWiki</a>
+<a href="#fnref6" class="footnote-backref">↩︎</a></li>
+<li id="fn7">以上两段皆来自<a href="https://m.psychonautwiki.org/wiki/Quetiapine"
+class="is-external-link" rel="noreferrer"
+target="_blank">PsychonautWiki</a>
+<a href="#fnref7" class="footnote-backref">↩︎</a></li>
+<li id="fn8">富马酸喹硫平片说明书（启维）
+<a href="#fnref8" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#地芬尼多1" class="toc-anchor"></a> 地芬尼多<sup><a href="#fn1" id="fnref1">[1]</a></sup>
 
 > 地芬尼多不是<a href="/Drugs/DPX" class="is-internal-link is-valid-page">地芬诺酯</a>，也没法od
@@ -26,16 +24,10 @@ class="is-internal-link is-valid-page">谵妄剂</a>。一般以盐酸配合物�
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://en.wikipedia.org/wiki/Diphenidol"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://en.wikipedia.org/wiki/Diphenidol"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

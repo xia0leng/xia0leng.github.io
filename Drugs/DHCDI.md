@@ -102,72 +102,33 @@ class="is-internal-link is-valid-page">阿片类成瘾</a>是无解的
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://en.wikipedia.org/wiki/Dihydrocodeine"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    <a href="https://m.psychonautwiki.org/wiki/Dihydrocodeine"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    <a href="https://www.ssp.co.jp/product/all/brt/"
-    class="is-external-link" rel="noreferrer"
-    target="_blank">SS制药中文官网</a>
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-4.  <div id="fn4">
-
-    <a href="https://www.ssp.co.jp/product/all/brt/"
-    class="is-external-link" rel="noreferrer" target="_blank">SS制药官网</a>
-    <a href="#fnref4" class="footnote-backref">↩︎</a>
-
-    </div>
-
-5.  <div id="fn5">
-
-    按照下列引出的官网介绍，应该是「ジヒドロコデインリン酸塩」，罗马音为Jihidoro-kodeinrin
-    san shio，即为Dihydro-Codeine
-    Phosphate，磷酸二氢可待因，和磷酸可待因不是同一种物质。二氢可待因比可待因效力强二倍。现在是2024.02.12.07:21，笔者在写到这里时才第一次知道BRON里的不是可待因，而是二氢可待因，因此将二氢可待因与可待因分为两个条目，正好可以将白兔BRON分开来
-    <a href="#fnref5" class="footnote-backref">↩︎</a>
-
-    </div>
-
-6.  <div id="fn6">
-
-    <a href="https://www.ssp.co.jp/product/all/brt/"
-    class="is-external-link" rel="noreferrer" target="_blank">SS制药官网</a>
-    <a href="#fnref6" class="footnote-backref">↩︎</a>
-
-    </div>
-
-7.  <div id="fn7">
-
-    仍然套用可待因的，<a href="https://m.psychonautwiki.org/wiki/Codeine"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref7" class="footnote-backref">↩︎</a>
-
-    </div>
-
-8.  <div id="fn8">
-
-    <a href="https://m.psychonautwiki.org/wiki/Codeine"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref8" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://en.wikipedia.org/wiki/Dihydrocodeine"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2"><a href="https://m.psychonautwiki.org/wiki/Dihydrocodeine"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3"><a href="https://www.ssp.co.jp/product/all/brt/"
+class="is-external-link" rel="noreferrer"
+target="_blank">SS制药中文官网</a>
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+<li id="fn4"><a href="https://www.ssp.co.jp/product/all/brt/"
+class="is-external-link" rel="noreferrer" target="_blank">SS制药官网</a>
+<a href="#fnref4" class="footnote-backref">↩︎</a></li>
+<li id="fn5">按照下列引出的官网介绍，应该是「ジヒドロコデインリン酸塩」，罗马音为Jihidoro-kodeinrin
+san shio，即为Dihydro-Codeine
+Phosphate，磷酸二氢可待因，和磷酸可待因不是同一种物质。二氢可待因比可待因效力强二倍。现在是2024.02.12.07:21，笔者在写到这里时才第一次知道BRON里的不是可待因，而是二氢可待因，因此将二氢可待因与可待因分为两个条目，正好可以将白兔BRON分开来
+<a href="#fnref5" class="footnote-backref">↩︎</a></li>
+<li id="fn6"><a href="https://www.ssp.co.jp/product/all/brt/"
+class="is-external-link" rel="noreferrer" target="_blank">SS制药官网</a>
+<a href="#fnref6" class="footnote-backref">↩︎</a></li>
+<li id="fn7">仍然套用可待因的，<a href="https://m.psychonautwiki.org/wiki/Codeine"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref7" class="footnote-backref">↩︎</a></li>
+<li id="fn8"><a href="https://m.psychonautwiki.org/wiki/Codeine"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref8" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

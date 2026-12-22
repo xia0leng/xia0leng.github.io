@@ -1,5 +1,3 @@
-<div>
-
 ## <a href="#z药物" class="toc-anchor"></a> Z药物
 
 **新型安眠药**有且仅有<a href="/Drugs/ZPD" class="is-internal-link is-valid-page">唑吡坦</a>(Zolpidem)、<a href="/zh/Drugs/ZPO"
@@ -13,16 +11,10 @@ class="is-internal-link is-valid-page">苯二氮卓类药物</a>，Z药物的优
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://m.baidu.com/bh/m/detail/ar_3572677083890802250"
-    class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://m.baidu.com/bh/m/detail/ar_3572677083890802250"
+class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

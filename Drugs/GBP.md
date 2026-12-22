@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#加巴喷丁" class="toc-anchor"></a> 加巴喷丁
 
 **加巴喷丁(Gabapentin, PR)**
@@ -72,45 +70,19 @@
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    照抄普瑞巴林 <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    作用太小都懒得写成瘾
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    <a href="https://en.wikipedia.org/wiki/Gabapentin"
-    class="is-external-link" rel="noopener" target="_blank">wikipedia</a>
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-4.  <div id="fn4">
-
-    <a href="https://m.psychonautwiki.org/wiki/Gabapentin"
-    class="is-external-link" rel="noopener" target="_blank">psywiki</a>
-    <a href="#fnref4" class="footnote-backref">↩︎</a>
-
-    </div>
-
-5.  <div id="fn5">
-
-    <a href="https://m.psychonautwiki.org/wiki/Gabapentin"
-    class="is-external-link" rel="noopener" target="_blank">psywiki</a>
-    <a href="#fnref5" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1">照抄普瑞巴林 <a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2">作用太小都懒得写成瘾
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3"><a href="https://en.wikipedia.org/wiki/Gabapentin"
+class="is-external-link" rel="noopener" target="_blank">wikipedia</a>
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+<li id="fn4"><a href="https://m.psychonautwiki.org/wiki/Gabapentin"
+class="is-external-link" rel="noopener" target="_blank">psywiki</a>
+<a href="#fnref4" class="footnote-backref">↩︎</a></li>
+<li id="fn5"><a href="https://m.psychonautwiki.org/wiki/Gabapentin"
+class="is-external-link" rel="noopener" target="_blank">psywiki</a>
+<a href="#fnref5" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

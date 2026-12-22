@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#茶苯海明" class="toc-anchor"></a> 茶苯海明
 
 > 茶苯海明基本不能用于od，且作为谵妄剂具有高毒性
@@ -82,69 +80,28 @@ class="toc-anchor"></a> 期间<sub>【以距离服药已过去的时间为标准
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://en.wikipedia.org/wiki/Diphenhydramine"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    <a href="https://en.wikipedia.org/wiki/Dimenhydrinate"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    <a href="https://www.yaofangwang.com/list/5894/"
-    class="is-external-link" rel="noreferrer" target="_blank">药房网网站</a>
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-4.  <div id="fn4">
-
-    <a href="https://www.yaofangwang.com/list/5894/"
-    class="is-external-link" rel="noreferrer" target="_blank">药房网网站</a>
-    <a href="#fnref4" class="footnote-backref">↩︎</a>
-
-    </div>
-
-5.  <div id="fn5">
-
-    这个是甜的 <a href="#fnref5" class="footnote-backref">↩︎</a>
-
-    </div>
-
-6.  <div id="fn6">
-
-    这个估计也是甜的 <a href="#fnref6" class="footnote-backref">↩︎</a>
-
-    </div>
-
-7.  <div id="fn7">
-
-    <a href="https://www.wenmi.com/article/pyvfuw02qjd2.html"
-    class="is-external-link" rel="noreferrer" target="_blank">这啥网站</a>
-    <a href="#fnref7" class="footnote-backref">↩︎</a>
-
-    </div>
-
-8.  <div id="fn8">
-
-    <a
-    href="https://m.psychonautwiki.org/w/index.php?title=Diphenhydramine&amp;_=#Dimenhydrinate"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref8" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://en.wikipedia.org/wiki/Diphenhydramine"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2"><a href="https://en.wikipedia.org/wiki/Dimenhydrinate"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3"><a href="https://www.yaofangwang.com/list/5894/"
+class="is-external-link" rel="noreferrer" target="_blank">药房网网站</a>
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+<li id="fn4"><a href="https://www.yaofangwang.com/list/5894/"
+class="is-external-link" rel="noreferrer" target="_blank">药房网网站</a>
+<a href="#fnref4" class="footnote-backref">↩︎</a></li>
+<li id="fn5">这个是甜的 <a href="#fnref5" class="footnote-backref">↩︎</a></li>
+<li id="fn6">这个估计也是甜的 <a href="#fnref6" class="footnote-backref">↩︎</a></li>
+<li id="fn7"><a href="https://www.wenmi.com/article/pyvfuw02qjd2.html"
+class="is-external-link" rel="noreferrer" target="_blank">这啥网站</a>
+<a href="#fnref7" class="footnote-backref">↩︎</a></li>
+<li id="fn8"><a
+href="https://m.psychonautwiki.org/w/index.php?title=Diphenhydramine&amp;_=#Dimenhydrinate"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref8" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

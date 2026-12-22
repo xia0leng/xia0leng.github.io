@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#奈福泮" class="toc-anchor"></a> 奈福泮
 
 > **奈福泮的精神药效尚且不确定且危险性较高，请不要贸然尝试。试验人员正在测试，稍安勿躁**
@@ -108,36 +106,20 @@ class="is-internal-link is-valid-page">解离</a>
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://en.wikipedia.org/wiki/Nefopam" class="is-external-link"
-    rel="noopener" target="_blank">wikipedia</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    <a href="https://en.wikipedia.org/wiki/Nefopam" class="is-external-link"
-    rel="noopener" target="_blank">wikipedia</a>
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    <a href="https://en.wikipedia.org/wiki/Nefopam" class="is-external-link"
-    rel="noopener" target="_blank">wikipedia</a>
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://en.wikipedia.org/wiki/Nefopam" class="is-external-link"
+rel="noopener" target="_blank">wikipedia</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2"><a href="https://en.wikipedia.org/wiki/Nefopam" class="is-external-link"
+rel="noopener" target="_blank">wikipedia</a>
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3"><a href="https://en.wikipedia.org/wiki/Nefopam" class="is-external-link"
+rel="noopener" target="_blank">wikipedia</a>
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>
 
 </div>
 
 <div>
-
-</div>

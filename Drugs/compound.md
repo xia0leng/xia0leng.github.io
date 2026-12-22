@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#复方专题" class="toc-anchor"></a> 复方专题
 
 清明之际咳连不断，因为支气管感染。在服用阿莫西林抗生素后就应该考虑如何止咳了——现在是真的需要<a href="/zh/Drugs/DXM"
@@ -146,24 +144,13 @@ class="is-internal-link is-valid-page">茶苯海明</a>【能用】
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a
-    href="https://kns.cnki.net/kcms2/article/abstract?v=eoCTaIZmBOMTFokCq4rkJY0s4uLmdUA_Y4dl_1R62VskXf-UUAw0dAvn3JJuqZLy01YuVqqQseCh6rHxQutV3C6XnGoACKYI9leG9faNRrZulzfv3lgNmR-0ee06h867VpkbKVjzzuI=&amp;uniplatform=NZKPT&amp;language=CHS"
-    class="is-external-link" rel="noopener" target="_blank">知网</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    我没学中医，我感觉这是这样的
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a
+href="https://kns.cnki.net/kcms2/article/abstract?v=eoCTaIZmBOMTFokCq4rkJY0s4uLmdUA_Y4dl_1R62VskXf-UUAw0dAvn3JJuqZLy01YuVqqQseCh6rHxQutV3C6XnGoACKYI9leG9faNRrZulzfv3lgNmR-0ee06h867VpkbKVjzzuI=&amp;uniplatform=NZKPT&amp;language=CHS"
+class="is-external-link" rel="noopener" target="_blank">知网</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2">我没学中医，我感觉这是这样的
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

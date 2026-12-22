@@ -62,52 +62,23 @@ class="is-internal-link is-valid-page">阿片类麻醉剂</a>，它撤效快，�
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://en.wikipedia.org/wiki/Ketamine"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    跳步，并省略了一部分作用
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    方便起见，视作其存在血清素能
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-4.  <div id="fn4">
-
-    <a href="https://www.med66.com/new/201210/jj201210172771.shtml"
-    class="is-external-link" rel="noreferrer" target="_blank">额</a>
-    <a href="#fnref4" class="footnote-backref">↩︎</a>
-
-    </div>
-
-5.  <div id="fn5">
-
-    <a href="https://m.psychonautwiki.org/wiki/Ketamine"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref5" class="footnote-backref">↩︎</a>
-
-    </div>
-
-6.  <div id="fn6">
-
-    <a href="https://en.wikipedia.org/wiki/Ketamine"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref6" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://en.wikipedia.org/wiki/Ketamine"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2">跳步，并省略了一部分作用
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3">方便起见，视作其存在血清素能
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+<li id="fn4"><a href="https://www.med66.com/new/201210/jj201210172771.shtml"
+class="is-external-link" rel="noreferrer" target="_blank">额</a>
+<a href="#fnref4" class="footnote-backref">↩︎</a></li>
+<li id="fn5"><a href="https://m.psychonautwiki.org/wiki/Ketamine"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref5" class="footnote-backref">↩︎</a></li>
+<li id="fn6"><a href="https://en.wikipedia.org/wiki/Ketamine"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref6" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

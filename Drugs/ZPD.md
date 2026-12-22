@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#唑吡坦" class="toc-anchor"></a> 唑吡坦
 
 **唑吡坦(Zolpidem, ZPD)**
@@ -127,64 +125,28 @@ class="is-internal-link is-valid-page">解离</a>
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://m.psychonautwiki.org/wiki/Zolpidem"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    <a href="https://m.psychonautwiki.org/wiki/Zolpidem"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    <a href="https://m.psychonautwiki.org/wiki/Zolpidem"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-4.  <div id="fn4">
-
-    <a href="https://m.psychonautwiki.org/wiki/Zolpidem"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref4" class="footnote-backref">↩︎</a>
-
-    </div>
-
-5.  <div id="fn5">
-
-    <a href="https://m.psychonautwiki.org/wiki/Zolpidem"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref5" class="footnote-backref">↩︎</a>
-
-    </div>
-
-6.  <div id="fn6">
-
-    <a href="https://m.psychonautwiki.org/wiki/Zolpidem"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref6" class="footnote-backref">↩︎</a>
-
-    </div>
-
-7.  <div id="fn7">
-
-    笔者就是看这个了解到唑吡坦如此神奇的，<a href="https://tieba.baidu.com/p/8249934158" class="is-external-link"
-    rel="noreferrer" target="_blank">贴吧</a>
-    <a href="#fnref7" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://m.psychonautwiki.org/wiki/Zolpidem"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2"><a href="https://m.psychonautwiki.org/wiki/Zolpidem"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3"><a href="https://m.psychonautwiki.org/wiki/Zolpidem"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+<li id="fn4"><a href="https://m.psychonautwiki.org/wiki/Zolpidem"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref4" class="footnote-backref">↩︎</a></li>
+<li id="fn5"><a href="https://m.psychonautwiki.org/wiki/Zolpidem"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref5" class="footnote-backref">↩︎</a></li>
+<li id="fn6"><a href="https://m.psychonautwiki.org/wiki/Zolpidem"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref6" class="footnote-backref">↩︎</a></li>
+<li id="fn7">笔者就是看这个了解到唑吡坦如此神奇的，<a href="https://tieba.baidu.com/p/8249934158" class="is-external-link"
+rel="noreferrer" target="_blank">贴吧</a>
+<a href="#fnref7" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

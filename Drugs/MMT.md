@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#美金刚" class="toc-anchor"></a> 美金刚
 
 > 灾难与毁灭的傻逼药物，兼全od药物中副作用最大的药物
@@ -132,24 +130,13 @@ class="is-internal-link is-valid-page">金刚烷胺</a>
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    部分引用，<a href="https://m.psychonautwiki.org/wiki/Memantine"
-    class="is-external-link" rel="noopener" target="_blank">psywiki</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    部分引用，<a href="https://m.psychonautwiki.org/wiki/Memantine"
-    class="is-external-link" rel="noopener" target="_blank">psywiki</a>
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1">部分引用，<a href="https://m.psychonautwiki.org/wiki/Memantine"
+class="is-external-link" rel="noopener" target="_blank">psywiki</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2">部分引用，<a href="https://m.psychonautwiki.org/wiki/Memantine"
+class="is-external-link" rel="noopener" target="_blank">psywiki</a>
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

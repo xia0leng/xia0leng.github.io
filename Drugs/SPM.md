@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#补充剂" class="toc-anchor"></a> 补充剂
 
 就像人饿了就要吃米饭来补充淀粉/糖类一样。补充剂是补充营养物质的药物或物质，例如米饭是补充淀粉的物质，维生素C片是补充维生素C的物质（这不算自指！）
@@ -243,76 +241,30 @@ Try)也可以补充血清素，不过显然5-羟色氨酸的效率要高一些
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    为了规避跨性别事象，去除了原文对男女性摄入差异的描述——男0.5女0.425
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    twit@PaitangOfficial
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    反正东抄西抄的就懒得引用了
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-4.  <div id="fn4">
-
-    反正东抄西抄的就懒得引用了
-    <a href="#fnref4" class="footnote-backref">↩︎</a>
-
-    </div>
-
-5.  <div id="fn5">
-
-    <a
-    href="https://wenku.baidu.com/view/a2dba7294531b90d6c85ec3a87c24028915f85a8.html?_wkts_=1714246131344&amp;bdQuery=%E7%89%9B%E5%A5%B6%E7%9A%84%E8%8B%AF%E4%B8%99%E6%B0%A8%E9%85%B8%E5%90%AB%E9%87%8F"
-    class="is-external-link" rel="noopener" target="_blank">baidu</a>
-    <a href="#fnref5" class="footnote-backref">↩︎</a>
-
-    </div>
-
-6.  <div id="fn6">
-
-    反正东抄西抄的就懒得引用了
-    <a href="#fnref6" class="footnote-backref">↩︎</a>
-
-    </div>
-
-7.  <div id="fn7">
-
-    反正东抄西抄的就懒得引用了
-    <a href="#fnref7" class="footnote-backref">↩︎</a>
-
-    </div>
-
-8.  <div id="fn8">
-
-    <a href="https://m.psychonautwiki.org/wiki/Melatonin"
-    class="is-external-link" rel="noopener" target="_blank">psywiki</a>
-    <a href="#fnref8" class="footnote-backref">↩︎</a>
-
-    </div>
-
-9.  <div id="fn9">
-
-    <a
-    href="https://baike.baidu.com/item/%E4%BA%8C%E5%8D%81%E4%BA%8C%E7%A2%B3%E5%85%AD%E7%83%AF%E9%85%B8/1514113?fromModule=lemma_inlink"
-    class="is-external-link" rel="noopener" target="_blank">baidu</a>
-    <a href="#fnref9" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1">为了规避跨性别事象，去除了原文对男女性摄入差异的描述——男0.5女0.425
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2">twit@PaitangOfficial
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3">反正东抄西抄的就懒得引用了
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+<li id="fn4">反正东抄西抄的就懒得引用了
+<a href="#fnref4" class="footnote-backref">↩︎</a></li>
+<li id="fn5"><a
+href="https://wenku.baidu.com/view/a2dba7294531b90d6c85ec3a87c24028915f85a8.html?_wkts_=1714246131344&amp;bdQuery=%E7%89%9B%E5%A5%B6%E7%9A%84%E8%8B%AF%E4%B8%99%E6%B0%A8%E9%85%B8%E5%90%AB%E9%87%8F"
+class="is-external-link" rel="noopener" target="_blank">baidu</a>
+<a href="#fnref5" class="footnote-backref">↩︎</a></li>
+<li id="fn6">反正东抄西抄的就懒得引用了
+<a href="#fnref6" class="footnote-backref">↩︎</a></li>
+<li id="fn7">反正东抄西抄的就懒得引用了
+<a href="#fnref7" class="footnote-backref">↩︎</a></li>
+<li id="fn8"><a href="https://m.psychonautwiki.org/wiki/Melatonin"
+class="is-external-link" rel="noopener" target="_blank">psywiki</a>
+<a href="#fnref8" class="footnote-backref">↩︎</a></li>
+<li id="fn9"><a
+href="https://baike.baidu.com/item/%E4%BA%8C%E5%8D%81%E4%BA%8C%E7%A2%B3%E5%85%AD%E7%83%AF%E9%85%B8/1514113?fromModule=lemma_inlink"
+class="is-external-link" rel="noopener" target="_blank">baidu</a>
+<a href="#fnref9" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

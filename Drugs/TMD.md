@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#曲马多" class="toc-anchor"></a> 曲马多
 
 > 别再靠近了！曲马多不仅具有最恐怖的<a href="/zh/Drugs/Opioids"
@@ -103,49 +101,23 @@ target="_blank">百度贴吧戒药吧</a>多看看
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://en.wikipedia.org/wiki/Tramadol"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    <a href="https://en.wikipedia.org/wiki/Tramadol"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    <a
-    href="https://www.baidu.com/bh/dict/ydyp_11419803061124650469?contentid=ydyp_11419803061124650469&amp;query=%E6%9B%B2%E9%A9%AC%E5%A4%9A%E5%8C%BB%E7%94%A8%E5%89%82%E9%87%8F&amp;sf_ch=ch_search_5713&amp;sf_ref=search&amp;subTab=%E7%94%A8%E6%B3%95%E7%94%A8%E9%87%8F&amp;tab=%E7%94%A8%E6%B3%95%E7%94%A8%E9%87%8F&amp;from=dicta&amp;isPageHome=1"
-    class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-4.  <div id="fn4">
-
-    <a href="https://m.psychonautwiki.org/wiki/Tramadol"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref4" class="footnote-backref">↩︎</a>
-
-    </div>
-
-5.  <div id="fn5">
-
-    <a href="https://m.psychonautwiki.org/wiki/Tramadol"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref5" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://en.wikipedia.org/wiki/Tramadol"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2"><a href="https://en.wikipedia.org/wiki/Tramadol"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3"><a
+href="https://www.baidu.com/bh/dict/ydyp_11419803061124650469?contentid=ydyp_11419803061124650469&amp;query=%E6%9B%B2%E9%A9%AC%E5%A4%9A%E5%8C%BB%E7%94%A8%E5%89%82%E9%87%8F&amp;sf_ch=ch_search_5713&amp;sf_ref=search&amp;subTab=%E7%94%A8%E6%B3%95%E7%94%A8%E9%87%8F&amp;tab=%E7%94%A8%E6%B3%95%E7%94%A8%E9%87%8F&amp;from=dicta&amp;isPageHome=1"
+class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+<li id="fn4"><a href="https://m.psychonautwiki.org/wiki/Tramadol"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref4" class="footnote-backref">↩︎</a></li>
+<li id="fn5"><a href="https://m.psychonautwiki.org/wiki/Tramadol"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref5" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#吡拉西坦" class="toc-anchor"></a> 吡拉西坦
 
 **吡拉西坦(piracetam)**
@@ -71,65 +69,29 @@
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://en.wikipedia.org/wiki/Piracetam"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipeida</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    <a href="https://m.psychonautwiki.org/wiki/Piracetam"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    <a href="https://m.psychonautwiki.org/wiki/Piracetam"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-4.  <div id="fn4">
-
-    <a
-    href="https://www.baidu.com/bh/dict/ydyp_15096168322018690993?contentid=ydyp_15096168322018690993&amp;query=%E5%90%A1%E6%8B%89%E8%A5%BF%E5%9D%A6%E5%8C%BB%E7%94%A8%E5%89%82%E9%87%8F&amp;sf_ch=ch_search_5713&amp;sf_ref=search&amp;subTab=%E7%94%A8%E6%B3%95%E7%94%A8%E9%87%8F&amp;tab=%E7%94%A8%E6%B3%95%E7%94%A8%E9%87%8F&amp;from=dicta&amp;isPageHome=1"
-    class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
-    <a href="#fnref4" class="footnote-backref">↩︎</a>
-
-    </div>
-
-5.  <div id="fn5">
-
-    <a href="https://en.wikipedia.org/wiki/Piracetam"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipeida</a>
-    <a href="#fnref5" class="footnote-backref">↩︎</a>
-
-    </div>
-
-6.  <div id="fn6">
-
-    <a href="https://en.wikipedia.org/wiki/Piracetam"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipeida</a>
-    <a href="#fnref6" class="footnote-backref">↩︎</a>
-
-    </div>
-
-7.  <div id="fn7">
-
-    <a href="https://m.psychonautwiki.org/wiki/Piracetam"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref7" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://en.wikipedia.org/wiki/Piracetam"
+class="is-external-link" rel="noreferrer" target="_blank">wikipeida</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2"><a href="https://m.psychonautwiki.org/wiki/Piracetam"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3"><a href="https://m.psychonautwiki.org/wiki/Piracetam"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+<li id="fn4"><a
+href="https://www.baidu.com/bh/dict/ydyp_15096168322018690993?contentid=ydyp_15096168322018690993&amp;query=%E5%90%A1%E6%8B%89%E8%A5%BF%E5%9D%A6%E5%8C%BB%E7%94%A8%E5%89%82%E9%87%8F&amp;sf_ch=ch_search_5713&amp;sf_ref=search&amp;subTab=%E7%94%A8%E6%B3%95%E7%94%A8%E9%87%8F&amp;tab=%E7%94%A8%E6%B3%95%E7%94%A8%E9%87%8F&amp;from=dicta&amp;isPageHome=1"
+class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
+<a href="#fnref4" class="footnote-backref">↩︎</a></li>
+<li id="fn5"><a href="https://en.wikipedia.org/wiki/Piracetam"
+class="is-external-link" rel="noreferrer" target="_blank">wikipeida</a>
+<a href="#fnref5" class="footnote-backref">↩︎</a></li>
+<li id="fn6"><a href="https://en.wikipedia.org/wiki/Piracetam"
+class="is-external-link" rel="noreferrer" target="_blank">wikipeida</a>
+<a href="#fnref6" class="footnote-backref">↩︎</a></li>
+<li id="fn7"><a href="https://m.psychonautwiki.org/wiki/Piracetam"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref7" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

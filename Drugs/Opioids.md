@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#阿片类药物" class="toc-anchor"></a> 阿片类药物
 
 > 最危险的阿片类药物，最恐怖的阿片类成瘾
@@ -124,49 +122,23 @@ class="is-internal-link is-valid-page">二氢可待因</a>、羟考酮、美沙�
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    笔者知道还有纳曲酮，但这就不在本wiki所能承载的范围内了
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    实际上是内啡肽促进分泌的二羟苯丙氨酸引起的，但于此省略一步
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    <a
-    href="https://baike.baidu.com/item/%E9%98%BF%E7%89%87%E7%B1%BB%E8%8D%AF%E7%89%A9%E4%B8%AD%E6%AF%92/5277967?fr=ge_ala"
-    class="is-external-link" rel="noopener" target="_blank">百度</a>
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-4.  <div id="fn4">
-
-    <a
-    href="https://baike.baidu.com/item/%E6%B5%B7%E6%B4%9B%E5%9B%A0/544824?fr=ge_ala"
-    class="is-external-link" rel="noopener" target="_blank">百度</a>
-    <a href="#fnref4" class="footnote-backref">↩︎</a>
-
-    </div>
-
-5.  <div id="fn5">
-
-    <a
-    href="https://baike.baidu.com/pic/%E6%B5%B7%E6%B4%9B%E5%9B%A0/544824/0/08f790529822720e3654d7117ecb0a46f31fab46?fr=lemma&amp;fromModule=lemma_content-image#aid=0&amp;pic=08f790529822720e3654d7117ecb0a46f31fab46"
-    class="is-external-link" rel="noopener" target="_blank">百度</a>
-    <a href="#fnref5" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1">笔者知道还有纳曲酮，但这就不在本wiki所能承载的范围内了
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2">实际上是内啡肽促进分泌的二羟苯丙氨酸引起的，但于此省略一步
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3"><a
+href="https://baike.baidu.com/item/%E9%98%BF%E7%89%87%E7%B1%BB%E8%8D%AF%E7%89%A9%E4%B8%AD%E6%AF%92/5277967?fr=ge_ala"
+class="is-external-link" rel="noopener" target="_blank">百度</a>
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+<li id="fn4"><a
+href="https://baike.baidu.com/item/%E6%B5%B7%E6%B4%9B%E5%9B%A0/544824?fr=ge_ala"
+class="is-external-link" rel="noopener" target="_blank">百度</a>
+<a href="#fnref4" class="footnote-backref">↩︎</a></li>
+<li id="fn5"><a
+href="https://baike.baidu.com/pic/%E6%B5%B7%E6%B4%9B%E5%9B%A0/544824/0/08f790529822720e3654d7117ecb0a46f31fab46?fr=lemma&amp;fromModule=lemma_content-image#aid=0&amp;pic=08f790529822720e3654d7117ecb0a46f31fab46"
+class="is-external-link" rel="noopener" target="_blank">百度</a>
+<a href="#fnref5" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

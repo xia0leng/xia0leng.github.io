@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#乙醇" class="toc-anchor"></a> 乙醇
 
 > ”No level of alcohol consumption is safe for our
@@ -166,65 +164,29 @@ class="is-internal-link is-valid-page">没有右美沙芬强烈罢了</a>。
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a
-    href="https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health"
-    class="is-external-link" rel="noreferrer"
-    target="_blank">https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    <a href="https://en.wikipedia.org/wiki/Alcohol_(drug)"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    <a href="https://en.wikipedia.org/wiki/Alcohol_(drug)"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-4.  <div id="fn4">
-
-    <a href="https://m.psychonautwiki.org/wiki/Alcohol"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref4" class="footnote-backref">↩︎</a>
-
-    </div>
-
-5.  <div id="fn5">
-
-    <a href="https://m.psychonautwiki.org/wiki/Caffeine#"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref5" class="footnote-backref">↩︎</a>
-
-    </div>
-
-6.  <div id="fn6">
-
-    逃离塔科夫，对私酒的描述
-    <a href="#fnref6" class="footnote-backref">↩︎</a>
-
-    </div>
-
-7.  <div id="fn7">
-
-    <a href="https://en.wikipedia.org/wiki/Alcohol_(drug)"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref7" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a
+href="https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health"
+class="is-external-link" rel="noreferrer"
+target="_blank">https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2"><a href="https://en.wikipedia.org/wiki/Alcohol_(drug)"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3"><a href="https://en.wikipedia.org/wiki/Alcohol_(drug)"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+<li id="fn4"><a href="https://m.psychonautwiki.org/wiki/Alcohol"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref4" class="footnote-backref">↩︎</a></li>
+<li id="fn5"><a href="https://m.psychonautwiki.org/wiki/Caffeine#"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref5" class="footnote-backref">↩︎</a></li>
+<li id="fn6">逃离塔科夫，对私酒的描述
+<a href="#fnref6" class="footnote-backref">↩︎</a></li>
+<li id="fn7"><a href="https://en.wikipedia.org/wiki/Alcohol_(drug)"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref7" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

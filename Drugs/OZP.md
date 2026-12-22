@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#奥氮平" class="toc-anchor"></a> 奥氮平
 
 > **比他妈<a href="/zh/Drugs/QTP"
@@ -62,24 +60,13 @@ class="is-internal-link is-valid-page">喹硫平</a>这个臭味相投的好兄�
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://en.wikipedia.org/wiki/Olanzapine"
-    class="is-external-link" rel="noopener" target="_blank">Wikipedia</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    <a href="https://en.wikipedia.org/wiki/Olanzapine"
-    class="is-external-link" rel="noopener" target="_blank">Wikipedia</a>
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://en.wikipedia.org/wiki/Olanzapine"
+class="is-external-link" rel="noopener" target="_blank">Wikipedia</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2"><a href="https://en.wikipedia.org/wiki/Olanzapine"
+class="is-external-link" rel="noopener" target="_blank">Wikipedia</a>
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

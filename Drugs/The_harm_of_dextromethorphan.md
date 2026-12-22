@@ -94,21 +94,12 @@ class="is-internal-link is-valid-page">血清素再摄取抑制</a>共有的SSRI
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    存疑，这可能与σ-1受体激动有关系
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    这句话的灵感来源于<a href="https://www.bilibili.com/video/BV1xg4y1c7Kx/"
-    class="is-external-link" rel="noopener" target="_blank">一段恐怖短片</a>。片中，即使儿子已经被怪物所取代，母亲仍然误以为那个怪物是真的儿子，并为此付出了她与她姐姐两人生命的代价
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1">存疑，这可能与σ-1受体激动有关系
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2">这句话的灵感来源于<a href="https://www.bilibili.com/video/BV1xg4y1c7Kx/"
+class="is-external-link" rel="noopener" target="_blank">一段恐怖短片</a>。片中，即使儿子已经被怪物所取代，母亲仍然误以为那个怪物是真的儿子，并为此付出了她与她姐姐两人生命的代价
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

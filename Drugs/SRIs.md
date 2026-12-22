@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#血清素再摄取抑制剂" class="toc-anchor"></a> 血清素再摄取抑制剂
 
 > 它们基本不能用于od，因为滥用下没有特殊的药效
@@ -299,79 +297,33 @@ class="is-internal-link is-valid-page">右美沙芬</a>略
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    来源于各个的wikipedia
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    来源于各个的wikipedia
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    其实安非他酮很不像是SRIs
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-4.  <div id="fn4">
-
-    <a href="https://m.baidu.com/bh/m/detail/ar_1165208255890821042"
-    class="is-external-link" rel="noopener" target="_blank">baidu</a>
-    <a href="#fnref4" class="footnote-backref">↩︎</a>
-
-    </div>
-
-5.  <div id="fn5">
-
-    <a
-    href="https://baike.baidu.com/item/5-%E7%BE%9F%E8%89%B2%E8%83%BA%E7%BB%BC%E5%90%88%E5%BE%81/6188504?fr=ge_ala"
-    class="is-external-link" rel="noopener" target="_blank">百度</a>
-    <a href="#fnref5" class="footnote-backref">↩︎</a>
-
-    </div>
-
-6.  <div id="fn6">
-
-    <a
-    href="https://en.wikipedia.org/wiki/Antidepressant_discontinuation_syndrome"
-    class="is-external-link" rel="noopener" target="_blank">wikipedia</a>
-    <a href="#fnref6" class="footnote-backref">↩︎</a>
-
-    </div>
-
-7.  <div id="fn7">
-
-    来源于各个的wikipedia
-    <a href="#fnref7" class="footnote-backref">↩︎</a>
-
-    </div>
-
-8.  <div id="fn8">
-
-    <a
-    href="https://www.baidu.com/bh/dict/ydyp_12452395658207985047?contentid=ydyp_12452395658207985047&amp;query=%E5%B8%95%E7%BD%97%E8%A5%BF%E6%B1%80&amp;sf_ch=ch_search_5713&amp;sf_ref=search&amp;subTab=%E7%94%A8%E8%8D%AF%E8%AF%B4%E6%98%8E&amp;from=dicta&amp;isPageHome=1"
-    class="is-external-link" rel="noopener" target="_blank">百度</a>
-    <a href="#fnref8" class="footnote-backref">↩︎</a>
-
-    </div>
-
-9.  <div id="fn9">
-
-    <a href="https://www.qqxiuzi.cn/bianma/erjinzhi.php"
-    class="is-external-link" rel="noopener" target="_blank">百度</a>
-    <a href="#fnref9" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1">来源于各个的wikipedia
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2">来源于各个的wikipedia
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3">其实安非他酮很不像是SRIs
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+<li id="fn4"><a href="https://m.baidu.com/bh/m/detail/ar_1165208255890821042"
+class="is-external-link" rel="noopener" target="_blank">baidu</a>
+<a href="#fnref4" class="footnote-backref">↩︎</a></li>
+<li id="fn5"><a
+href="https://baike.baidu.com/item/5-%E7%BE%9F%E8%89%B2%E8%83%BA%E7%BB%BC%E5%90%88%E5%BE%81/6188504?fr=ge_ala"
+class="is-external-link" rel="noopener" target="_blank">百度</a>
+<a href="#fnref5" class="footnote-backref">↩︎</a></li>
+<li id="fn6"><a
+href="https://en.wikipedia.org/wiki/Antidepressant_discontinuation_syndrome"
+class="is-external-link" rel="noopener" target="_blank">wikipedia</a>
+<a href="#fnref6" class="footnote-backref">↩︎</a></li>
+<li id="fn7">来源于各个的wikipedia
+<a href="#fnref7" class="footnote-backref">↩︎</a></li>
+<li id="fn8"><a
+href="https://www.baidu.com/bh/dict/ydyp_12452395658207985047?contentid=ydyp_12452395658207985047&amp;query=%E5%B8%95%E7%BD%97%E8%A5%BF%E6%B1%80&amp;sf_ch=ch_search_5713&amp;sf_ref=search&amp;subTab=%E7%94%A8%E8%8D%AF%E8%AF%B4%E6%98%8E&amp;from=dicta&amp;isPageHome=1"
+class="is-external-link" rel="noopener" target="_blank">百度</a>
+<a href="#fnref8" class="footnote-backref">↩︎</a></li>
+<li id="fn9"><a href="https://www.qqxiuzi.cn/bianma/erjinzhi.php"
+class="is-external-link" rel="noopener" target="_blank">百度</a>
+<a href="#fnref9" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

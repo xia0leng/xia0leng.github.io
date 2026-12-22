@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#丙泊酚" class="toc-anchor"></a> 丙泊酚
 
 **丙泊酚（Propofol, DIPRIVAN）**
@@ -69,96 +67,55 @@
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    Kumar, A. et al. (2012). GABA Receptor Modulation by Propofol.
-    *Journal of Neurochemistry*. DOI:
-    <a href="https://doi.org/10.1111/jnc.12014" class="is-external-link"
-    rel="noopener" target="_blank">10.1111/jnc.12014</a>.
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    Riss, J. et al. (2008). Mechanism of Action of Anesthetic Agents.
-    *Journal of Neurosurgical Anesthesiology*. DOI:
-    <a href="https://doi.org/10.1097/ANA.0b013e318186d0c6"
-    class="is-external-link" rel="noopener"
-    target="_blank">10.1097/ANA.0b013e318186d0c6</a>.
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    Franks, N.P. (2008). General Anesthesia: From Molecular Targets to
-    Neuronal Pathways of Sleep and Arousal. *Annals of the New York
-    Academy of Sciences*. DOI:
-    <a href="https://doi.org/10.1196/annals.1417.016"
-    class="is-external-link" rel="noopener"
-    target="_blank">10.1196/annals.1417.016</a>.
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-4.  <div id="fn4">
-
-    Smith, C. et al. (2009). Lipid Modulation of Ion Channels by
-    Propofol. *British Journal of Pharmacology*. DOI:
-    <a href="https://doi.org/10.1111/j.1476-5381.2009.00565.x"
-    class="is-external-link" rel="noopener"
-    target="_blank">10.1111/j.1476-5381.2009.00565.x</a>.
-    <a href="#fnref4" class="footnote-backref">↩︎</a>
-
-    </div>
-
-5.  <div id="fn5">
-
-    Mechoulam, R. et al. (1998). The Endocannabinoid System: Mechanisms
-    and Therapeutic Applications. *Journal of Clinical Investigation*.
-    DOI:
-    <a href="https://doi.org/10.1172/JCI39429" class="is-external-link"
-    rel="noopener" target="_blank">10.1172/JCI39429</a>.
-    <a href="#fnref5" class="footnote-backref">↩︎</a>
-
-    </div>
-
-6.  <div id="fn6">
-
-    Hibino, H. et al. (2010). Inwardly Rectifying Potassium Channels:
-    Their Structure, Function, and Physiological Roles. *Physiological
-    Reviews*. DOI: <a href="https://doi.org/10.1152/physrev.00021.2009"
-    class="is-external-link" rel="noopener"
-    target="_blank">10.1152/physrev.00021.2009</a>.
-    <a href="#fnref6" class="footnote-backref">↩︎</a>
-
-    </div>
-
-7.  <div id="fn7">
-
-    Shafer, S.L. et al. (2008). Pharmacokinetics and Pharmacodynamics of
-    Propofol. *Journal of Clinical Anesthesia*. DOI:
-    <a href="https://doi.org/10.1016/j.jclinane.2008.07.004"
-    class="is-external-link" rel="noopener"
-    target="_blank">10.1016/j.jclinane.2008.07.004</a>.
-    <a href="#fnref7" class="footnote-backref">↩︎</a>
-
-    </div>
-
-8.  <div id="fn8">
-
-    Bardenheuer, H.J. et al. (2000). Propofol and Cerebral Blood Flow
-    and Metabolism. *Acta Anaesthesiologica Scandinavica*. DOI:
-    <a href="https://doi.org/10.1034/j.1399-6576.2000.440807.x"
-    class="is-external-link" rel="noopener"
-    target="_blank">10.1034/j.1399-6576.2000.440807.x</a>.
-    <a href="#fnref8" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1">Kumar, A. et al. (2012). GABA Receptor Modulation by Propofol.
+*Journal of Neurochemistry*. DOI:
+<a href="https://doi.org/10.1111/jnc.12014" class="is-external-link"
+rel="noopener" target="_blank">10.1111/jnc.12014</a>.
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2">Riss, J. et al. (2008). Mechanism of Action of Anesthetic Agents.
+*Journal of Neurosurgical Anesthesiology*. DOI:
+<a href="https://doi.org/10.1097/ANA.0b013e318186d0c6"
+class="is-external-link" rel="noopener"
+target="_blank">10.1097/ANA.0b013e318186d0c6</a>.
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3">Franks, N.P. (2008). General Anesthesia: From Molecular Targets to
+Neuronal Pathways of Sleep and Arousal. *Annals of the New York
+Academy of Sciences*. DOI:
+<a href="https://doi.org/10.1196/annals.1417.016"
+class="is-external-link" rel="noopener"
+target="_blank">10.1196/annals.1417.016</a>.
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+<li id="fn4">Smith, C. et al. (2009). Lipid Modulation of Ion Channels by
+Propofol. *British Journal of Pharmacology*. DOI:
+<a href="https://doi.org/10.1111/j.1476-5381.2009.00565.x"
+class="is-external-link" rel="noopener"
+target="_blank">10.1111/j.1476-5381.2009.00565.x</a>.
+<a href="#fnref4" class="footnote-backref">↩︎</a></li>
+<li id="fn5">Mechoulam, R. et al. (1998). The Endocannabinoid System: Mechanisms
+and Therapeutic Applications. *Journal of Clinical Investigation*.
+DOI:
+<a href="https://doi.org/10.1172/JCI39429" class="is-external-link"
+rel="noopener" target="_blank">10.1172/JCI39429</a>.
+<a href="#fnref5" class="footnote-backref">↩︎</a></li>
+<li id="fn6">Hibino, H. et al. (2010). Inwardly Rectifying Potassium Channels:
+Their Structure, Function, and Physiological Roles. *Physiological
+Reviews*. DOI: <a href="https://doi.org/10.1152/physrev.00021.2009"
+class="is-external-link" rel="noopener"
+target="_blank">10.1152/physrev.00021.2009</a>.
+<a href="#fnref6" class="footnote-backref">↩︎</a></li>
+<li id="fn7">Shafer, S.L. et al. (2008). Pharmacokinetics and Pharmacodynamics of
+Propofol. *Journal of Clinical Anesthesia*. DOI:
+<a href="https://doi.org/10.1016/j.jclinane.2008.07.004"
+class="is-external-link" rel="noopener"
+target="_blank">10.1016/j.jclinane.2008.07.004</a>.
+<a href="#fnref7" class="footnote-backref">↩︎</a></li>
+<li id="fn8">Bardenheuer, H.J. et al. (2000). Propofol and Cerebral Blood Flow
+and Metabolism. *Acta Anaesthesiologica Scandinavica*. DOI:
+<a href="https://doi.org/10.1034/j.1399-6576.2000.440807.x"
+class="is-external-link" rel="noopener"
+target="_blank">10.1034/j.1399-6576.2000.440807.x</a>.
+<a href="#fnref8" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

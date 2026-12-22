@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#地芬诺酯" class="toc-anchor"></a> 地芬诺酯
 
 > 地芬诺酯不是<a href="/Drugs/DPD" class="is-internal-link is-valid-page">地芬尼多</a>，还隐含了<a href="/Drugs/Opioids"
@@ -64,48 +62,22 @@ class="toc-anchor"></a> 剂量 【以60kg，无耐药性，复方地芬诺酯为
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a
-    href="https://baike.baidu.com/item/%E5%9C%B0%E8%8A%AC%E8%AF%BA%E9%85%AF/3204170?fr=ge_ala#2-1"
-    class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    我抄了点可待因的 <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    <a href="https://m.baidu.com/bh/m/detail/ar_4562512152024099403"
-    class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-4.  <div id="fn4">
-
-    <a href="https://www.bilibili.com/video/BV13d4y1u7Qx"
-    class="is-external-link" rel="noreferrer" target="_blank">广州禁毒</a>
-    <a href="#fnref4" class="footnote-backref">↩︎</a>
-
-    </div>
-
-5.  <div id="fn5">
-
-    <a
-    href="https://baike.baidu.com/item/%E5%9C%B0%E8%8A%AC%E8%AF%BA%E9%85%AF/3204170?fr=ge_ala#2-1"
-    class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
-    <a href="#fnref5" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a
+href="https://baike.baidu.com/item/%E5%9C%B0%E8%8A%AC%E8%AF%BA%E9%85%AF/3204170?fr=ge_ala#2-1"
+class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2">我抄了点可待因的 <a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3"><a href="https://m.baidu.com/bh/m/detail/ar_4562512152024099403"
+class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+<li id="fn4"><a href="https://www.bilibili.com/video/BV13d4y1u7Qx"
+class="is-external-link" rel="noreferrer" target="_blank">广州禁毒</a>
+<a href="#fnref4" class="footnote-backref">↩︎</a></li>
+<li id="fn5"><a
+href="https://baike.baidu.com/item/%E5%9C%B0%E8%8A%AC%E8%AF%BA%E9%85%AF/3204170?fr=ge_ala#2-1"
+class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
+<a href="#fnref5" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

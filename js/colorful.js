@@ -1323,7 +1323,7 @@ async function loadDocument(source) {
         throw new Error(`HTTP ${response.status}: ${url.pathname}`);
     }
     const text = await response.text();
-    return /\.md$/i.test(url.pathname) ? marked.parse(text) : text;
+    return /\.md$/i.test(url.pathname) ? '<main class="markdown-body">' + marked.parse(text) + '</main>' : text;
 }
 
 function execute(key, action, urlPath = resolvePath(key, action)) {

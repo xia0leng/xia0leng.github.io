@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#苯二氮卓类药物" class="toc-anchor"></a> 苯二氮卓类药物
 
 **苯二氮卓类药物(BenZodiazepine Drugs, BZD)**
@@ -163,8 +161,6 @@ class="toc-anchor"></a> 剂量【以60kg，平均地无耐药性，无联合药�
 
 ### <a href="#药理差异7" class="toc-anchor"></a> 药理差异<sup><a href="#fn7" id="fnref7">[7]</a></sup>
 
-<div class="table-container">
-
 |    作用时间    |   药物   | 达峰浓度时间 |  半衰期  |   代谢物   |
 |:--------------:|:--------:|:------------:|:--------:|:----------:|
 |  短效类 3h~8h  |  三唑仑  |      1h      |  2h~3h   | 有活性 7h  |
@@ -179,16 +175,12 @@ class="toc-anchor"></a> 剂量【以60kg，平均地无耐药性，无联合药�
 |                |  氯氮卓  |    2h~4h     | 15h~50h  | 有活性 82h |
 |                |  夸西泮  |      2h      | 30h~100h | 有活性 73h |
 
-</div>
-
 ### <a href="#化学差异8" class="toc-anchor"></a> 化学差异<sup><a href="#fn8" id="fnref8">[8]</a></sup>
 
 这是苯二氮䓬。所有苯二氮卓类药物都是以它为骨架\
 <img src="/odwiki-bzd.svg" class="align-center" alt="odwiki-bzd.svg" />
 
 甲三氮唑并：1-甲基-\[1,2,4\]-三氮唑\[4,3-α\]
-
-<div class="table-container">
 
 | 药物名 | R<sub>1</sub> | R<sub>2</sub> | R<sub>3</sub> | R<sub>4</sub> | 其他 |
 |:---|:--:|:--:|:--:|:--:|:--:|
@@ -207,74 +199,31 @@ class="toc-anchor"></a> 剂量【以60kg，平均地无耐药性，无联合药�
 | 氯氮卓 | -Cl |  |  |  | 4-酮-1-去氢-2-甲胺- |
 | 夸西泮 | -Cl | 2,2,2-三氟乙基 |  | -F | 2-硫酮- |
 
-</div>
-
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    逃离塔科夫，灯塔商人对话
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    <a
-    href="https://zh.wikipedia.org/wiki/%E8%8B%AF%E4%BA%8C%E6%B0%AE%E4%93%AC%E7%B1%BB"
-    class="is-external-link" rel="noopener" target="_blank">wikipedia</a>
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    <a
-    href="https://baijiahao.baidu.com/s?id=1770757128455017234&amp;wfr=spider&amp;for=pc"
-    class="is-external-link" rel="noopener" target="_blank">百度</a>
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-4.  <div id="fn4">
-
-    备注：这位笔者所指的不是后藤
-    <a href="#fnref4" class="footnote-backref">↩︎</a>
-
-    </div>
-
-5.  <div id="fn5">
-
-    <a href="https://en.wikipedia.org/wiki/Alprazolam"
-    class="is-external-link" rel="noopener" target="_blank">wikipedia</a>
-    <a href="#fnref5" class="footnote-backref">↩︎</a>
-
-    </div>
-
-6.  <div id="fn6">
-
-    <a href="https://en.wikipedia.org/wiki/Alprazolam"
-    class="is-external-link" rel="noopener" target="_blank">wikipedia</a>
-    <a href="#fnref6" class="footnote-backref">↩︎</a>
-
-    </div>
-
-7.  <div id="fn7">
-
-    药理学（第9版），P118
-    <a href="#fnref7" class="footnote-backref">↩︎</a>
-
-    </div>
-
-8.  <div id="fn8">
-
-    笔者很久没学过化学了，难免会有差错，还请各位指出！
-    <a href="#fnref8" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1">逃离塔科夫，灯塔商人对话
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2"><a
+href="https://zh.wikipedia.org/wiki/%E8%8B%AF%E4%BA%8C%E6%B0%AE%E4%93%AC%E7%B1%BB"
+class="is-external-link" rel="noopener" target="_blank">wikipedia</a>
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3"><a
+href="https://baijiahao.baidu.com/s?id=1770757128455017234&amp;wfr=spider&amp;for=pc"
+class="is-external-link" rel="noopener" target="_blank">百度</a>
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+<li id="fn4">备注：这位笔者所指的不是后藤
+<a href="#fnref4" class="footnote-backref">↩︎</a></li>
+<li id="fn5"><a href="https://en.wikipedia.org/wiki/Alprazolam"
+class="is-external-link" rel="noopener" target="_blank">wikipedia</a>
+<a href="#fnref5" class="footnote-backref">↩︎</a></li>
+<li id="fn6"><a href="https://en.wikipedia.org/wiki/Alprazolam"
+class="is-external-link" rel="noopener" target="_blank">wikipedia</a>
+<a href="#fnref6" class="footnote-backref">↩︎</a></li>
+<li id="fn7">药理学（第9版），P118
+<a href="#fnref7" class="footnote-backref">↩︎</a></li>
+<li id="fn8">笔者很久没学过化学了，难免会有差错，还请各位指出！
+<a href="#fnref8" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

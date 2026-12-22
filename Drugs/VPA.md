@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#丙戊酸" class="toc-anchor"></a> 丙戊酸
 
 **丙戊酸(Valproate, VPA)** 是抗癫痫药、抗躁狂药，属于镇静剂
@@ -65,24 +63,13 @@ class="toc-anchor"></a> 期间 <sub>【以距离服药已过去的时间为标�
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://en.wikipedia.org/wiki/Valproate"
-    class="is-external-link" rel="noopener" target="_blank">wikipedia</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    <a href="https://en.wikipedia.org/wiki/Valproate"
-    class="is-external-link" rel="noopener" target="_blank">wikipedia</a>
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://en.wikipedia.org/wiki/Valproate"
+class="is-external-link" rel="noopener" target="_blank">wikipedia</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2"><a href="https://en.wikipedia.org/wiki/Valproate"
+class="is-external-link" rel="noopener" target="_blank">wikipedia</a>
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

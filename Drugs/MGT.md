@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#苏糖酸镁" class="toc-anchor"></a> 苏糖酸镁
 
 > 请留心，该物质被发掘具有药理作用于2010年，文献稀缺，请谨慎对待<sup><a href="#fn1" id="fnref1">[1]</a></sup>
@@ -104,50 +102,24 @@ class="is-internal-link is-valid-page">咖啡因</a>可以增强兴奋
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://zhuanlan.zhihu.com/p/375335101"
-    class="is-external-link" rel="noopener" target="_blank">知乎</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    <a
-    href="https://www.chemicalbook.com/ProductChemicalPropertiesCB12517918.htm"
-    class="is-external-link" rel="noopener" target="_blank">ccb</a>
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    <a
-    href="https://www.chemicalbook.com/ProductChemicalPropertiesCB12489934.htm"
-    class="is-external-link" rel="noopener" target="_blank">ccb</a>
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-4.  <div id="fn4">
-
-    <a href="https://zhuanlan.zhihu.com/p/476311221?utm_id=0"
-    class="is-external-link" rel="noopener" target="_blank">知乎</a>
-    <a href="#fnref4" class="footnote-backref">↩︎</a>
-
-    </div>
-
-5.  <div id="fn5">
-
-    <a href="https://magtein.cn/technology.html" class="is-external-link"
-    rel="noopener" target="_blank">Magtein公司官网</a>l
-    <a href="#fnref5" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://zhuanlan.zhihu.com/p/375335101"
+class="is-external-link" rel="noopener" target="_blank">知乎</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2"><a
+href="https://www.chemicalbook.com/ProductChemicalPropertiesCB12517918.htm"
+class="is-external-link" rel="noopener" target="_blank">ccb</a>
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3"><a
+href="https://www.chemicalbook.com/ProductChemicalPropertiesCB12489934.htm"
+class="is-external-link" rel="noopener" target="_blank">ccb</a>
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+<li id="fn4"><a href="https://zhuanlan.zhihu.com/p/476311221?utm_id=0"
+class="is-external-link" rel="noopener" target="_blank">知乎</a>
+<a href="#fnref4" class="footnote-backref">↩︎</a></li>
+<li id="fn5"><a href="https://magtein.cn/technology.html" class="is-external-link"
+rel="noopener" target="_blank">Magtein公司官网</a>l
+<a href="#fnref5" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

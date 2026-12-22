@@ -1,0 +1,191 @@
+/* Markdown typography for od-wiki / Drugs pages.
+ * Strictly scoped to .markdown-body so it never leaks into index.html desktop UI.
+ */
+
+body:has(> main.markdown-body) {
+  margin: 0;
+  padding: 24px 20px 48px;
+  background-color: #fffafd;
+  color: #2c2235;
+  font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+body:has(> main.markdown-body) > main.markdown-body {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.markdown-body {
+  line-height: 1.75;
+  font-size: 15px;
+  color: #2c2235;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.markdown-body > :first-child {
+  margin-top: 0;
+}
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3,
+.markdown-body h4,
+.markdown-body h5,
+.markdown-body h6 {
+  margin: 1.35em 0 0.6em;
+  line-height: 1.35;
+  font-weight: 700;
+  color: var(--darkred, #c23b7a);
+}
+
+.markdown-body h1 {
+  font-size: 1.75em;
+  padding-bottom: 0.3em;
+  border-bottom: 2px solid var(--purple, #d8ccff);
+}
+
+.markdown-body h2 {
+  font-size: 1.4em;
+  padding-bottom: 0.2em;
+  border-bottom: 1px solid rgba(150, 120, 200, 0.35);
+}
+
+.markdown-body h3 {
+  font-size: 1.2em;
+}
+
+.markdown-body h4 {
+  font-size: 1.05em;
+}
+
+.markdown-body p {
+  margin: 0.75em 0;
+}
+
+.markdown-body a {
+  color: #6b4eff;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.markdown-body a:hover {
+  color: #d9488b;
+}
+
+.markdown-body ul,
+.markdown-body ol {
+  margin: 0.75em 0;
+  padding-left: 1.8em;
+}
+
+.markdown-body li {
+  margin: 0.3em 0;
+}
+
+.markdown-body blockquote {
+  margin: 1em 0;
+  padding: 0.65em 1em;
+  border-left: 4px solid var(--darkpurple, #7c66dc);
+  background-color: rgba(197, 188, 255, 0.18);
+  border-radius: 0 6px 6px 0;
+}
+
+.markdown-body blockquote > :first-child {
+  margin-top: 0;
+}
+
+.markdown-body blockquote > :last-child {
+  margin-bottom: 0;
+}
+
+.markdown-body hr {
+  border: 0;
+  border-top: 1px solid rgba(150, 120, 200, 0.45);
+  margin: 1.5em 0;
+}
+
+.markdown-body .table-container {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1em 0;
+}
+
+.markdown-body table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 100%;
+  margin: 1em 0;
+  display: block;
+  overflow-x: auto;
+  font-size: 0.94em;
+}
+
+.markdown-body th,
+.markdown-body td {
+  border: 1px solid rgba(140, 110, 180, 0.45);
+  padding: 6px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.markdown-body th {
+  background-color: rgba(197, 188, 255, 0.28);
+  font-weight: 700;
+}
+
+.markdown-body tr:nth-child(even) td {
+  background-color: rgba(255, 255, 255, 0.45);
+}
+
+.markdown-body img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1em 0;
+  border-radius: 6px;
+}
+
+.markdown-body code {
+  padding: 0.15em 0.35em;
+  background-color: rgba(140, 110, 180, 0.15);
+  border-radius: 4px;
+  font-size: 0.92em;
+}
+
+.markdown-body pre {
+  padding: 12px 14px;
+  overflow-x: auto;
+  background-color: rgba(140, 110, 180, 0.12);
+  border-radius: 6px;
+}
+
+.markdown-body pre code {
+  padding: 0;
+  background: none;
+}
+
+.markdown-body sup,
+.markdown-body sub {
+  font-size: 0.75em;
+  line-height: 0;
+}
+
+.markdown-body .footnotes {
+  margin-top: 1.5em;
+  padding-top: 0.8em;
+  font-size: 0.9em;
+  color: #554866;
+}
+
+.markdown-body .footnotes ol {
+  padding-left: 1.6em;
+}
+
+.markdown-body .footnotes li {
+  margin: 0.4em 0;
+}
+
+.markdown-body .toc-anchor {
+  text-decoration: none;
+}

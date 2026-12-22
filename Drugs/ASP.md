@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#氨磺必利" class="toc-anchor"></a> 氨磺必利
 
 **氨磺必利(Amisulpiride)**
@@ -42,25 +40,14 @@
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://en.wikipedia.org/wiki/Amisulpride"
-    class="is-external-link" rel="noreferrer" target="_blank">Wikipedia</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    <a
-    href="https://baike.baidu.com/item/%E6%B0%A8%E7%A3%BA%E5%BF%85%E5%88%A9/1480731?fr=ge_ala"
-    class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://en.wikipedia.org/wiki/Amisulpride"
+class="is-external-link" rel="noreferrer" target="_blank">Wikipedia</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2"><a
+href="https://baike.baidu.com/item/%E6%B0%A8%E7%A3%BA%E5%BF%85%E5%88%A9/1480731?fr=ge_ala"
+class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

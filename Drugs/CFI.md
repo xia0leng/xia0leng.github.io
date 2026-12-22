@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#咖啡因" class="toc-anchor"></a> 咖啡因
 
 **咖啡因(Caffeine, CFI)**
@@ -132,128 +130,52 @@ class="is-internal-link is-valid-page">茶氨酸</a>搭配，可以减少双方�
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://m.psychonautwiki.org/wiki/Caffeine#"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    <a href="https://en.wikipedia.org/wiki/Caffeine"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    实际上，尽管应该说咖啡因具有成瘾性，但这种成瘾性仍在可控范围内
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-4.  <div id="fn4">
-
-    <a href="https://en.wikipedia.org/wiki/Caffeine"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref4" class="footnote-backref">↩︎</a>
-
-    </div>
-
-5.  <div id="fn5">
-
-    <a
-    href="https://en.wikipedia.org/wiki/Caffeine#/media/File:Caffeine_metabolites.svg"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref5" class="footnote-backref">↩︎</a>
-
-    </div>
-
-6.  <div id="fn6">
-
-    <a href="https://en.wikipedia.org/wiki/Caffeine"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref6" class="footnote-backref">↩︎</a>
-
-    </div>
-
-7.  <div id="fn7">
-
-    <a href="https://en.wikipedia.org/wiki/Caffeine"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref7" class="footnote-backref">↩︎</a>
-
-    </div>
-
-8.  <div id="fn8">
-
-    <a href="https://m.psychonautwiki.org/wiki/Caffeine#"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref8" class="footnote-backref">↩︎</a>
-
-    </div>
-
-9.  <div id="fn9">
-
-    <a href="https://m.psychonautwiki.org/wiki/Caffeine#"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref9" class="footnote-backref">↩︎</a>
-
-    </div>
-
-10. <div id="fn10">
-
-    <a href="https://en.wikipedia.org/wiki/Caffeine"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref10" class="footnote-backref">↩︎</a>
-
-    </div>
-
-11. <div id="fn11">
-
-    <a href="https://m.psychonautwiki.org/wiki/Caffeine#"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref11" class="footnote-backref">↩︎</a>
-
-    </div>
-
-12. <div id="fn12">
-
-    <a href="https://m.psychonautwiki.org/wiki/Caffeine#"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref12" class="footnote-backref">↩︎</a>
-
-    </div>
-
-13. <div id="fn13">
-
-    <a href="https://en.wikipedia.org/wiki/Caffeine"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref13" class="footnote-backref">↩︎</a>
-
-    </div>
-
-14. <div id="fn14">
-
-    <a href="https://m.psychonautwiki.org/wiki/Caffeine#"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref14" class="footnote-backref">↩︎</a>
-
-    </div>
-
-15. <div id="fn15">
-
-    <a href="https://m.psychonautwiki.org/wiki/Caffeine#"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref15" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://m.psychonautwiki.org/wiki/Caffeine#"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2"><a href="https://en.wikipedia.org/wiki/Caffeine"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3">实际上，尽管应该说咖啡因具有成瘾性，但这种成瘾性仍在可控范围内
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+<li id="fn4"><a href="https://en.wikipedia.org/wiki/Caffeine"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref4" class="footnote-backref">↩︎</a></li>
+<li id="fn5"><a
+href="https://en.wikipedia.org/wiki/Caffeine#/media/File:Caffeine_metabolites.svg"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref5" class="footnote-backref">↩︎</a></li>
+<li id="fn6"><a href="https://en.wikipedia.org/wiki/Caffeine"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref6" class="footnote-backref">↩︎</a></li>
+<li id="fn7"><a href="https://en.wikipedia.org/wiki/Caffeine"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref7" class="footnote-backref">↩︎</a></li>
+<li id="fn8"><a href="https://m.psychonautwiki.org/wiki/Caffeine#"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref8" class="footnote-backref">↩︎</a></li>
+<li id="fn9"><a href="https://m.psychonautwiki.org/wiki/Caffeine#"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref9" class="footnote-backref">↩︎</a></li>
+<li id="fn10"><a href="https://en.wikipedia.org/wiki/Caffeine"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref10" class="footnote-backref">↩︎</a></li>
+<li id="fn11"><a href="https://m.psychonautwiki.org/wiki/Caffeine#"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref11" class="footnote-backref">↩︎</a></li>
+<li id="fn12"><a href="https://m.psychonautwiki.org/wiki/Caffeine#"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref12" class="footnote-backref">↩︎</a></li>
+<li id="fn13"><a href="https://en.wikipedia.org/wiki/Caffeine"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref13" class="footnote-backref">↩︎</a></li>
+<li id="fn14"><a href="https://m.psychonautwiki.org/wiki/Caffeine#"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref14" class="footnote-backref">↩︎</a></li>
+<li id="fn15"><a href="https://m.psychonautwiki.org/wiki/Caffeine#"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref15" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

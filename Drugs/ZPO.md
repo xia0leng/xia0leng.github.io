@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#扎来普隆" class="toc-anchor"></a> 扎来普隆
 
 **扎来普隆(Zaleplon)**
@@ -46,24 +44,13 @@ GRIL OVERDOSE』的药物「海波隆 CP」，还可以称其为**海波隆**
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://m.psychonautwiki.org/wiki/Zolpidem"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    <a href="https://m.psychonautwiki.org/wiki/Zolpidem"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://m.psychonautwiki.org/wiki/Zolpidem"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2"><a href="https://m.psychonautwiki.org/wiki/Zolpidem"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

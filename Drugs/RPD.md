@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#利培酮" class="toc-anchor"></a> 利培酮
 
 **利培酮(Risperidone)**
@@ -47,33 +45,17 @@ class="is-internal-link is-valid-page">报告8-过量利培酮的噩梦</a>**
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://en.wikipedia.org/wiki/Risperidone"
-    class="is-external-link" rel="noreferrer" target="_blank">Wikipedia</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    <a href="https://en.wikipedia.org/wiki/Risperidone"
-    class="is-external-link" rel="noreferrer" target="_blank">Wikipedia</a>
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    <a
-    href="https://www.baidu.com/bh/dict/ydyp_12245558013265915031?contentid=ydyp_12245558013265915031&amp;query=%E5%88%A9%E5%9F%B9%E9%85%AE%E5%8C%BB%E7%94%A8%E5%89%82%E9%87%8F&amp;sf_ch=ch_search_5713&amp;sf_ref=search&amp;subTab=%E7%94%A8%E6%B3%95%E7%94%A8%E9%87%8F&amp;tab=%E7%94%A8%E6%B3%95%E7%94%A8%E9%87%8F&amp;from=dicta&amp;isPageHome=1"
-    class="is-external-link" rel="noreferrer" target="_blank">百度</a>
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://en.wikipedia.org/wiki/Risperidone"
+class="is-external-link" rel="noreferrer" target="_blank">Wikipedia</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2"><a href="https://en.wikipedia.org/wiki/Risperidone"
+class="is-external-link" rel="noreferrer" target="_blank">Wikipedia</a>
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3"><a
+href="https://www.baidu.com/bh/dict/ydyp_12245558013265915031?contentid=ydyp_12245558013265915031&amp;query=%E5%88%A9%E5%9F%B9%E9%85%AE%E5%8C%BB%E7%94%A8%E5%89%82%E9%87%8F&amp;sf_ch=ch_search_5713&amp;sf_ref=search&amp;subTab=%E7%94%A8%E6%B3%95%E7%94%A8%E9%87%8F&amp;tab=%E7%94%A8%E6%B3%95%E7%94%A8%E9%87%8F&amp;from=dicta&amp;isPageHome=1"
+class="is-external-link" rel="noreferrer" target="_blank">百度</a>
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

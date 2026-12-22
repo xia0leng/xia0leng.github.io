@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#苯海索" class="toc-anchor"></a> 苯海索
 
 > 苯海索基本不能用于od，且作为谵妄剂具有高毒性
@@ -60,24 +58,13 @@ class="is-internal-link is-valid-page">金刚烷胺</a>青春版，苯海拉明p
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://en.wikipedia.org/wiki/Trihexyphenidyl"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    <a href="https://m.baidu.com/bh/m/detail/ar_10781421097588700654"
-    class="is-external-link" rel="noreferrer" target="_blank">我抄抄抄</a>
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://en.wikipedia.org/wiki/Trihexyphenidyl"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2"><a href="https://m.baidu.com/bh/m/detail/ar_10781421097588700654"
+class="is-external-link" rel="noreferrer" target="_blank">我抄抄抄</a>
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

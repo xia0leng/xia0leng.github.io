@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#巴氯芬" class="toc-anchor"></a> 巴氯芬
 
 > 狗喂巴氯芬，越喂越牛逼！
@@ -66,30 +64,14 @@ class="toc-anchor"></a> 期间 <sub>【以距离服药已过去的时间为标�
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://en.wikipedia.org/wiki/Baclofen"
-    class="is-external-link" rel="noopener" target="_blank">wikipedia</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    照抄普瑞巴林 <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    <a href="https://m.psychonautwiki.org/wiki/Baclofen"
-    class="is-external-link" rel="noopener" target="_blank">psywiki</a>
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://en.wikipedia.org/wiki/Baclofen"
+class="is-external-link" rel="noopener" target="_blank">wikipedia</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2">照抄普瑞巴林 <a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3"><a href="https://m.psychonautwiki.org/wiki/Baclofen"
+class="is-external-link" rel="noopener" target="_blank">psywiki</a>
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

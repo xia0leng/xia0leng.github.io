@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#异丙嗪" class="toc-anchor"></a> 异丙嗪
 
 > 基本不能用作od
@@ -38,22 +36,11 @@
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://en.wikipedia.org/wiki/Promethazine"
-    class="is-external-link" rel="noopener" target="_blank">wikipedia</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    估计是拮抗 <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://en.wikipedia.org/wiki/Promethazine"
+class="is-external-link" rel="noopener" target="_blank">wikipedia</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2">估计是拮抗 <a href="#fnref2" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

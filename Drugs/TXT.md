@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#托莫西汀" class="toc-anchor"></a> 托莫西汀
 
 **托莫西汀**别名**阿托西汀(Atomoxetine)**，是抗ADHD药物，属于非苯丙胺类兴奋剂、兴奋型抗精神病剂。一般以盐酸配合物，即**盐酸托莫西汀**
@@ -64,40 +62,19 @@ class="toc-anchor"></a> 剂量<sub>【以60kg，平均地无耐药性，无联�
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://en.wikipedia.org/wiki/Atomoxetine"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    <a href="https://health.baidu.com/m/detail/ar_12348978522701237380"
-    class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    <a href="https://health.baidu.com/m/detail/ar_12348978522701237380"
-    class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-4.  <div id="fn4">
-
-    <a href="https://en.wikipedia.org/wiki/Atomoxetine"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>。代谢部分跳步
-    <a href="#fnref4" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://en.wikipedia.org/wiki/Atomoxetine"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2"><a href="https://health.baidu.com/m/detail/ar_12348978522701237380"
+class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3"><a href="https://health.baidu.com/m/detail/ar_12348978522701237380"
+class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+<li id="fn4"><a href="https://en.wikipedia.org/wiki/Atomoxetine"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>。代谢部分跳步
+<a href="#fnref4" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

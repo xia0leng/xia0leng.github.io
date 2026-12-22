@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#茶氨酸" class="toc-anchor"></a> 茶氨酸
 
 > 众多物质之中，唯一几乎没有长期副作用，不存在成瘾性的物质
@@ -95,78 +93,32 @@ class="is-internal-link is-valid-page">美金刚</a>
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    不好考证正确性，笔者存在凑数嫌疑，<a
-    href="https://baike.baidu.com/item/%E8%8C%B6%E6%B0%A8%E9%85%B8/689782?fr=ge_ala"
-    class="is-external-link" rel="noopener" target="_blank">百度百科</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    于急性副作用的范围，甚至同等条件的辣椒都比这要大。因此，其实副作用到这一步，都可以忽略了
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    <a href="https://www.xjishu.com/zhuanli/27/202310685116.html"
-    class="is-external-link" rel="noopener" target="_blank">什么网站啊</a>
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-4.  <div id="fn4">
-
-    <a href="https://m.psychonautwiki.org/wiki/Theanine"
-    class="is-external-link" rel="noopener" target="_blank">psywiki</a>
-    <a href="#fnref4" class="footnote-backref">↩︎</a>
-
-    </div>
-
-5.  <div id="fn5">
-
-    8-12小时后降至初始浓度，12h/8.5≈1.4h
-    <a href="#fnref5" class="footnote-backref">↩︎</a>
-
-    </div>
-
-6.  <div id="fn6">
-
-    部分引用，<a href="https://m.psychonautwiki.org/wiki/Theanine"
-    class="is-external-link" rel="noopener" target="_blank">psywiki</a>
-    <a href="#fnref6" class="footnote-backref">↩︎</a>
-
-    </div>
-
-7.  <div id="fn7">
-
-    <a href="https://www.zhihu.com/tardis/bd/ans/2678234613"
-    class="is-external-link" rel="noopener" target="_blank">知乎</a>
-    <a href="#fnref7" class="footnote-backref">↩︎</a>
-
-    </div>
-
-8.  <div id="fn8">
-
-    <a href="https://m.psychonautwiki.org/wiki/Theanine"
-    class="is-external-link" rel="noopener" target="_blank">psywiki</a>
-    <a href="#fnref8" class="footnote-backref">↩︎</a>
-
-    </div>
-
-9.  <div id="fn9">
-
-    12h这个数据来源于笔者自己
-    <a href="#fnref9" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1">不好考证正确性，笔者存在凑数嫌疑，<a
+href="https://baike.baidu.com/item/%E8%8C%B6%E6%B0%A8%E9%85%B8/689782?fr=ge_ala"
+class="is-external-link" rel="noopener" target="_blank">百度百科</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2">于急性副作用的范围，甚至同等条件的辣椒都比这要大。因此，其实副作用到这一步，都可以忽略了
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3"><a href="https://www.xjishu.com/zhuanli/27/202310685116.html"
+class="is-external-link" rel="noopener" target="_blank">什么网站啊</a>
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+<li id="fn4"><a href="https://m.psychonautwiki.org/wiki/Theanine"
+class="is-external-link" rel="noopener" target="_blank">psywiki</a>
+<a href="#fnref4" class="footnote-backref">↩︎</a></li>
+<li id="fn5">8-12小时后降至初始浓度，12h/8.5≈1.4h
+<a href="#fnref5" class="footnote-backref">↩︎</a></li>
+<li id="fn6">部分引用，<a href="https://m.psychonautwiki.org/wiki/Theanine"
+class="is-external-link" rel="noopener" target="_blank">psywiki</a>
+<a href="#fnref6" class="footnote-backref">↩︎</a></li>
+<li id="fn7"><a href="https://www.zhihu.com/tardis/bd/ans/2678234613"
+class="is-external-link" rel="noopener" target="_blank">知乎</a>
+<a href="#fnref7" class="footnote-backref">↩︎</a></li>
+<li id="fn8"><a href="https://m.psychonautwiki.org/wiki/Theanine"
+class="is-external-link" rel="noopener" target="_blank">psywiki</a>
+<a href="#fnref8" class="footnote-backref">↩︎</a></li>
+<li id="fn9">12h这个数据来源于笔者自己
+<a href="#fnref9" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

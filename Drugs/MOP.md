@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#吗啡" class="toc-anchor"></a> 吗啡
 
 > 别再靠近了！吗啡具有最恐怖的<a href="/zh/Drugs/Opioids"
@@ -113,80 +111,34 @@ Morphine is coming! Morphine is coming!
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://en.wikipedia.org/wiki/Morphine"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    <a
-    href="https://yaopin.bmcx.com/qianglipibalu__yaopinchaxun/?uc_biz_str=S:custom%7CC:smrobot"
-    class="is-external-link" rel="noreferrer" target="_blank">什么网站</a>
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    还是往高了算 <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-4.  <div id="fn4">
-
-    每片4mg阿片，每4mg阿片含0.4mg吗啡
-    <a href="#fnref4" class="footnote-backref">↩︎</a>
-
-    </div>
-
-5.  <div id="fn5">
-
-    <a href="https://m.psychonautwiki.org/wiki/Morphine"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref5" class="footnote-backref">↩︎</a>
-
-    </div>
-
-6.  <div id="fn6">
-
-    <a
-    href="https://www.baidu.com/bh/dict/ydyp_12182831918557093488?contentid=ydyp_12182831918557093488&amp;query=%E5%90%97%E5%95%A1%E7%94%A8%E9%87%8F&amp;sf_ch=ch_search_5713&amp;sf_ref=search&amp;subTab=%E7%94%A8%E6%B3%95%E7%94%A8%E9%87%8F&amp;tab=%E7%94%A8%E6%B3%95%E7%94%A8%E9%87%8F&amp;from=dicta&amp;isPageHome=1"
-    class="is-external-link" rel="noreferrer" target="_blank">百度</a>
-    <a href="#fnref6" class="footnote-backref">↩︎</a>
-
-    </div>
-
-7.  <div id="fn7">
-
-    <a
-    href="https://www.baidu.com/bh/dict/ydyp_12182831918557093488?contentid=ydyp_12182831918557093488&amp;query=%E5%90%97%E5%95%A1%E7%94%A8%E9%87%8F&amp;sf_ch=ch_search_5713&amp;sf_ref=search&amp;subTab=%E7%94%A8%E6%B3%95%E7%94%A8%E9%87%8F&amp;tab=%E7%94%A8%E6%B3%95%E7%94%A8%E9%87%8F&amp;from=dicta&amp;isPageHome=1"
-    class="is-external-link" rel="noreferrer" target="_blank">百度</a>
-    <a href="#fnref7" class="footnote-backref">↩︎</a>
-
-    </div>
-
-8.  <div id="fn8">
-
-    <a href="https://m.psychonautwiki.org/wiki/Codeine"
-    class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
-    <a href="#fnref8" class="footnote-backref">↩︎</a>
-
-    </div>
-
-9.  <div id="fn9">
-
-    <a href="https://zhidao.baidu.com/question/274123487061121485.html"
-    class="is-external-link" rel="noreferrer" target="_blank">百度</a>
-    <a href="#fnref9" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://en.wikipedia.org/wiki/Morphine"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2"><a
+href="https://yaopin.bmcx.com/qianglipibalu__yaopinchaxun/?uc_biz_str=S:custom%7CC:smrobot"
+class="is-external-link" rel="noreferrer" target="_blank">什么网站</a>
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3">还是往高了算 <a href="#fnref3" class="footnote-backref">↩︎</a></li>
+<li id="fn4">每片4mg阿片，每4mg阿片含0.4mg吗啡
+<a href="#fnref4" class="footnote-backref">↩︎</a></li>
+<li id="fn5"><a href="https://m.psychonautwiki.org/wiki/Morphine"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref5" class="footnote-backref">↩︎</a></li>
+<li id="fn6"><a
+href="https://www.baidu.com/bh/dict/ydyp_12182831918557093488?contentid=ydyp_12182831918557093488&amp;query=%E5%90%97%E5%95%A1%E7%94%A8%E9%87%8F&amp;sf_ch=ch_search_5713&amp;sf_ref=search&amp;subTab=%E7%94%A8%E6%B3%95%E7%94%A8%E9%87%8F&amp;tab=%E7%94%A8%E6%B3%95%E7%94%A8%E9%87%8F&amp;from=dicta&amp;isPageHome=1"
+class="is-external-link" rel="noreferrer" target="_blank">百度</a>
+<a href="#fnref6" class="footnote-backref">↩︎</a></li>
+<li id="fn7"><a
+href="https://www.baidu.com/bh/dict/ydyp_12182831918557093488?contentid=ydyp_12182831918557093488&amp;query=%E5%90%97%E5%95%A1%E7%94%A8%E9%87%8F&amp;sf_ch=ch_search_5713&amp;sf_ref=search&amp;subTab=%E7%94%A8%E6%B3%95%E7%94%A8%E9%87%8F&amp;tab=%E7%94%A8%E6%B3%95%E7%94%A8%E9%87%8F&amp;from=dicta&amp;isPageHome=1"
+class="is-external-link" rel="noreferrer" target="_blank">百度</a>
+<a href="#fnref7" class="footnote-backref">↩︎</a></li>
+<li id="fn8"><a href="https://m.psychonautwiki.org/wiki/Codeine"
+class="is-external-link" rel="noreferrer" target="_blank">psywiki</a>
+<a href="#fnref8" class="footnote-backref">↩︎</a></li>
+<li id="fn9"><a href="https://zhidao.baidu.com/question/274123487061121485.html"
+class="is-external-link" rel="noreferrer" target="_blank">百度</a>
+<a href="#fnref9" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

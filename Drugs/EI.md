@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#酶抑制剂" class="toc-anchor"></a> 酶抑制剂
 
 酶是一种蛋白质，就像工具一般，负责转化体内的化学物质，且极度高效。体内每个细胞里都有酶，肝脏代谢药物就是依靠酶。而酶抑制剂可以抑制酶的正常转化功能
@@ -149,56 +147,25 @@ class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://www.sohu.com/a/240169829_440090"
-    class="is-external-link" rel="noreferrer" target="_blank">sohu</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    <a href="https://www.sohu.com/a/240169829_440090"
-    class="is-external-link" rel="noreferrer" target="_blank">sohu</a>
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    <a
-    href="https://baike.baidu.com/item/%E7%9F%B3%E6%9D%89%E7%A2%B1%E7%94%B2/1558090?fr=ge_ala"
-    class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-4.  <div id="fn4">
-
-    <a href="https://en.wikipedia.org/wiki/Donepezil"
-    class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
-    <a href="#fnref4" class="footnote-backref">↩︎</a>
-
-    </div>
-
-5.  <div id="fn5">
-
-    <a
-    href="https://baike.baidu.com/item/%E8%BF%B7%E8%BF%AD%E9%A6%99%E9%85%B8/8708996?fr=ge_ala"
-    class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
-    <a href="#fnref5" class="footnote-backref">↩︎</a>
-
-    </div>
-
-6.  <div id="fn6">
-
-    东拼七凑 <a href="#fnref6" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://www.sohu.com/a/240169829_440090"
+class="is-external-link" rel="noreferrer" target="_blank">sohu</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2"><a href="https://www.sohu.com/a/240169829_440090"
+class="is-external-link" rel="noreferrer" target="_blank">sohu</a>
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3"><a
+href="https://baike.baidu.com/item/%E7%9F%B3%E6%9D%89%E7%A2%B1%E7%94%B2/1558090?fr=ge_ala"
+class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+<li id="fn4"><a href="https://en.wikipedia.org/wiki/Donepezil"
+class="is-external-link" rel="noreferrer" target="_blank">wikipedia</a>
+<a href="#fnref4" class="footnote-backref">↩︎</a></li>
+<li id="fn5"><a
+href="https://baike.baidu.com/item/%E8%BF%B7%E8%BF%AD%E9%A6%99%E9%85%B8/8708996?fr=ge_ala"
+class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
+<a href="#fnref5" class="footnote-backref">↩︎</a></li>
+<li id="fn6">东拼七凑 <a href="#fnref6" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

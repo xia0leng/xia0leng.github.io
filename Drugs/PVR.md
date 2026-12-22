@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#喷托维林" class="toc-anchor"></a> 喷托维林
 
 > 喷托维林基本不能用于od，且作为谵妄剂具有高毒性
@@ -35,24 +33,13 @@ yuán酸配合物，即**枸橼酸喷托维林**。**基本不能od**
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://en.wikipedia.org/wiki/Pentoxyverine"
-    class="is-external-link" rel="noopener" target="_blank">wikipedia</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    <a href="https://en.wikipedia.org/wiki/Pentoxyverine"
-    class="is-external-link" rel="noopener" target="_blank">wikipedia</a>
-    <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://en.wikipedia.org/wiki/Pentoxyverine"
+class="is-external-link" rel="noopener" target="_blank">wikipedia</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2"><a href="https://en.wikipedia.org/wiki/Pentoxyverine"
+class="is-external-link" rel="noopener" target="_blank">wikipedia</a>
+<a href="#fnref2" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>

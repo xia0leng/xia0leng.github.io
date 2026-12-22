@@ -1,5 +1,3 @@
-<div>
-
 # <a href="#阿立哌唑" class="toc-anchor"></a> 阿立哌唑
 
 > **阿立哌唑我恨你**
@@ -53,39 +51,18 @@
 
 ------------------------------------------------------------------------
 
-<div class="section footnotes">
-
-1.  <div id="fn1">
-
-    <a href="https://en.wikipedia.org/wiki/Aripiprazole"
-    class="is-external-link" rel="noreferrer" target="_blank">Wikipedia</a>
-    <a href="#fnref1" class="footnote-backref">↩︎</a>
-
-    </div>
-
-2.  <div id="fn2">
-
-    by. 后藤 <a href="#fnref2" class="footnote-backref">↩︎</a>
-
-    </div>
-
-3.  <div id="fn3">
-
-    <a href="https://en.wikipedia.org/wiki/Aripiprazole"
-    class="is-external-link" rel="noreferrer" target="_blank">Wikipedia</a>
-    <a href="#fnref3" class="footnote-backref">↩︎</a>
-
-    </div>
-
-4.  <div id="fn4">
-
-    <a
-    href="https://www.baidu.com/bh/dict/ydyp_12481071767553057392?contentid=ydyp_12481071767553057392&amp;query=%E9%98%BF%E7%AB%8B%E5%93%8C%E5%94%91%E7%94%A8%E9%87%8F&amp;sf_ch=ch_search_5713&amp;sf_ref=search&amp;subTab=%E7%94%A8%E6%B3%95%E7%94%A8%E9%87%8F&amp;tab=%E7%94%A8%E6%B3%95%E7%94%A8%E9%87%8F&amp;from=dicta&amp;isPageHome=1"
-    class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
-    <a href="#fnref4" class="footnote-backref">↩︎</a>
-
-    </div>
-
-</div>
-
-</div>
+<section class="footnotes">
+<ol>
+<li id="fn1"><a href="https://en.wikipedia.org/wiki/Aripiprazole"
+class="is-external-link" rel="noreferrer" target="_blank">Wikipedia</a>
+<a href="#fnref1" class="footnote-backref">↩︎</a></li>
+<li id="fn2">by. 后藤 <a href="#fnref2" class="footnote-backref">↩︎</a></li>
+<li id="fn3"><a href="https://en.wikipedia.org/wiki/Aripiprazole"
+class="is-external-link" rel="noreferrer" target="_blank">Wikipedia</a>
+<a href="#fnref3" class="footnote-backref">↩︎</a></li>
+<li id="fn4"><a
+href="https://www.baidu.com/bh/dict/ydyp_12481071767553057392?contentid=ydyp_12481071767553057392&amp;query=%E9%98%BF%E7%AB%8B%E5%93%8C%E5%94%91%E7%94%A8%E9%87%8F&amp;sf_ch=ch_search_5713&amp;sf_ref=search&amp;subTab=%E7%94%A8%E6%B3%95%E7%94%A8%E9%87%8F&amp;tab=%E7%94%A8%E6%B3%95%E7%94%A8%E9%87%8F&amp;from=dicta&amp;isPageHome=1"
+class="is-external-link" rel="noreferrer" target="_blank">baidu</a>
+<a href="#fnref4" class="footnote-backref">↩︎</a></li>
+</ol>
+</section>
